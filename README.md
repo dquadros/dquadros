@@ -19,10 +19,10 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Crítica: One Train Later](http://dqsoft.blogspot.com/2026/12/critica-one-train-later.html)
 - [Vinte e Um Anos do Blog!!!](http://dqsoft.blogspot.com/2026/12/vinte-e-um-anos-do-blog.html)
 - [Diário de Viagem: Holanda parte 2](http://dqsoft.blogspot.com/2026/11/diario-de-viagem-holanda-parte-2.html)
 - [Diário de Viagem: Holanda](http://dqsoft.blogspot.com/2026/11/diario-de-viagem-holanda.html)
-- [Maratona de Projetos 2026: Depertador e Treinador de Sono](http://dqsoft.blogspot.com/2026/10/maratona-de-projetos-2026-depertador-e.html)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="left">
