@@ -19,10 +19,10 @@
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Querido Diário: Brigando com Procrastinação](http://dqsoft.blogspot.com/2026/12/querido-diario-brigando-com.html)
 - [Kit para Soldar: Canhão Eletromagnético](http://dqsoft.blogspot.com/2026/12/kit-para-soldar-canhao-eletromagnetico.html)
 - [Crítica: Sophistication &amp; Simplicity](http://dqsoft.blogspot.com/2026/12/critica-sophistication-simplicity.html)
 - [A Grande Lista de Ideias de Projetos &lpar;&quot;GLIP&quot;&rpar; - Revisão para 2027](http://dqsoft.blogspot.com/2026/12/a-grande-lista-de-ideias-de-projetos.html)
-- [Crítica: One Train Later](http://dqsoft.blogspot.com/2026/12/critica-one-train-later.html)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="left">
